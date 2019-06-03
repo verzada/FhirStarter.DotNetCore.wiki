@@ -1,6 +1,6 @@
 See https://github.com/verzada/FhirStarter.DotNetCore/blob/master/src/FhirStarter.R4.Twisted.Core/Startup.cs
 
-Easiest way to the goal is to add the following code and possibly modifiy it.
+Easiest way to the goal is to add the following code and possibly modify it.
 
 
             app.UseExceptionHandler(a => a.Run(async context =>
