@@ -2,7 +2,7 @@ See https://github.com/verzada/FhirStarter.DotNetCore/blob/master/src/FhirStarte
 
 Easiest way to the goal is to add the following code and possibly modifiy it.
 
-``       
+
             app.UseExceptionHandler(a => a.Run(async context =>
             {
                 var feature = context.Features.Get<IExceptionHandlerPathFeature>();
@@ -16,4 +16,4 @@ Easiest way to the goal is to add the following code and possibly modifiy it.
                     context.Response.ContentType = "application/json";
                     await context.Response.WriteAsync(result);
                 }
-            }));
+            })); 
